@@ -23,3 +23,5 @@ It should select a partner randomly, then select the number of peers we need and
 
 ## Do we need handleJoin and handleId?
 Do we really need to have a special UUID for each address ? Isn't the address sufficient to identify a same peer ?
+
+handleId seems to be here to populate the peers array and sends its port when joining, handleJoin seems to relay the message received to peers he knows as a shuffle so that these peers contact the peer wanting to join.
