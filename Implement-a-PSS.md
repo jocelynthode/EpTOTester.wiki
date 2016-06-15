@@ -21,5 +21,5 @@ The bytebuffer[] passed should contain the map of new peers (their address so th
 It should select a partner randomly, then select the number of peers we need and send them to the partner chosen (and increment the age)
 
 
-## Do we need handleJoin ?
+## Do we need handleJoin and handleId?
 Do we really need to have a special UUID for each address ? Isn't the address sufficient to identify a same peer ?
