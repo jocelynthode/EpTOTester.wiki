@@ -7,7 +7,7 @@ We need to modify :
 We should probably take into account the age of peers in our view.
 
 ## Overlay
-We need to use the MulticastChannel connect() to create connections.
+We need to use the MulticastChannel connect() to create connections. This way we start the PSS.
 
 handleShuffle and shuffle are the two main methods to be modified.
 
