@@ -7,6 +7,8 @@ We need to modify :
 We should probably take into account the age of peers in our view.
 
 ## Overlay
+We need to use the MulticastChannel connect() to create connections.
+
 handleShuffle and shuffle are the two main methods to be modified.
 
 * handleShuffle() : Used when we receive possible new peers to update our random view
