@@ -23,7 +23,10 @@ The bytebuffer[] passed should contain the map of new peers (their address so th
 It should select a partner randomly, then select the number of peers we need and send them to the partner chosen (and increment the age)
 
 
-## Do we need handleJoin and handleId?
-Do we really need to have a special UUID for each address ? Isn't the address sufficient to identify a same peer ?
+## HandleId + HandleJoin
+
 
 handleId seems to be here to populate the peers array and sends its port when joining, handleJoin seems to relay the message received to peers he knows as a shuffle so that these peers contact the peer wanting to join.
+
+## peers in Overlay
+are connected peers automatically added here ?
