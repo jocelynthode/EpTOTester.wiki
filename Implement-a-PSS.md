@@ -29,4 +29,4 @@ It should select a partner randomly, then select the number of peers we need and
 handleId seems to be here to populate the peers array and sends its port when joining, handleJoin seems to relay the message received to peers he knows as a shuffle so that these peers contact the peer wanting to join.
 
 ## peers in Overlay
-are connected peers automatically added here ?
+When we use connect they are automatically added to peers in overlay
