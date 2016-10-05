@@ -1,6 +1,7 @@
 # Roadmap October 2016
 ## General
 * [ ] Define Goal further down the line
+
 ## Testing
 * [ ] Automate testing
 * [ ] Prettify the automated tests
