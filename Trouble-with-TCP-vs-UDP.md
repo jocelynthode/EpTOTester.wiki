@@ -10,3 +10,8 @@ We can try to:
 * Compress using GZipInput/Outputstream
 * Don't send an object but the events directly
 * Send multiple messages comprised of fractions of the ball instead of the ball directly
+
+# What was done
+* Compressing using GZip
+* Sending events fields as Int and Long instead of events
+* Split balls bigger than 5k Bytes
