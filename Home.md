@@ -18,8 +18,8 @@
 * [ ] Find a way to fix the max events per packet (MTU?)
 * [ ] Check if GZip is used the right way
 * [ ] Find a way to pass the delta as a program arg
-* [ ] Add argparse4j to JGroupsTester
-* [ ] Enhance JGroupsTester run scripts (since we can't use docker swarm we have to "hack" a solution)
+* [x] Add argparse4j to JGroupsTester
+* [x] Enhance JGroupsTester run scripts (since we can't use docker swarm we have to "hack" a solution)
 
 
 
