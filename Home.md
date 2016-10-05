@@ -4,8 +4,8 @@
 * [ ] Choose values to test for (should we test for 60 and 300 only?)
 
 ## Testing
-* [ ] Automate testing
-* [x] Prettify the automated tests
+* [x] Automate testing
+* [ ] Prettify the automated tests
 * [ ] Find a nice way to count packets sent (Wireshark?)
 * [ ] Check if JMH might be adapted to our project
 
