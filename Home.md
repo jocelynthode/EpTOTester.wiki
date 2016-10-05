@@ -1,7 +1,7 @@
 # Roadmap October 2016
 ## General
 * [ ] Define Goal further down the line
-* [ ] Choose values to test for (should we test for 60 and 300 only?)
+* [ ] Choose values to test for (should we test for 60 and 250 only?)
 
 ## Testing
 * [x] Automate testing
