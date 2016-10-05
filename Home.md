@@ -1,11 +1,11 @@
 # Roadmap October 2016
 ## General
 * [ ] Define Goal further down the line
+* [ ] Choose values to test for (should we test for 60 and 300 only?)
 
 ## Testing
 * [ ] Automate testing
-* [ ] Prettify the automated tests
-* [ ] Choose values to test for (should we test for 60 and 300 only?)
+* [x] Prettify the automated tests
 * [ ] Find a nice way to count packets sent (Wireshark?)
 * [ ] Check if JMH might be adapted to our project
 
@@ -15,6 +15,7 @@
 
 ## Code
 * [ ] Improve packet size efficiency for the PSS
+* [ ] Find a way to fix the max events per packet (MTU?)
 * [ ] Check if GZip is used the right way
 * [ ] Find a way to pass the delta as a program arg
 * [ ] Add argparse4j to JGroupsTester
