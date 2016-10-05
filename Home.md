@@ -10,8 +10,8 @@
 * [ ] Check if JMH might be adapted to our project
 
 ## Improve Base OpenNebula Image
-* [ ] Add memory capacity : `GRUB_CMDLINE_LINUX_DEFAULT="cgroup_enable=memory swapaccount=1 quiet"`
-* [ ] chown data folder
+* [x] Add memory capacity : `GRUB_CMDLINE_LINUX_DEFAULT="cgroup_enable=memory swapaccount=1 quiet"`
+* [x] chown data folder
 
 ## Code
 * [ ] Improve packet size efficiency for the PSS
