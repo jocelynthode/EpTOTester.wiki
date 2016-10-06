@@ -12,6 +12,6 @@ We can try to:
 * Send multiple messages comprised of fractions of the ball instead of the ball directly
 
 # What was done
-* Compressing using GZip
+* Drop GZip as the overhead was bigger than the gains from the compressions
 * Sending events fields as Int and Long instead of events
 * Split balls bigger than 5k Bytes
