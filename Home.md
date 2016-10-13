@@ -5,8 +5,8 @@
 
 ## Testing
 * [x] Automate testing
-* [ ] Prettify the automated tests
-* [ ] Find a nice way to count packets sent (Wireshark?)
+* [x] Prettify the automated tests
+* [x] Find a nice way to count packets sent (Wireshark?)
 * [ ] Check if JMH might be adapted to our project
 
 ## Improve Base OpenNebula Image
@@ -15,7 +15,7 @@
 
 ## Code
 * [x] Improve packet size efficiency for the PSS
-* [ ] Find a way to fix the max events per packet (MTU? or just use 576 ? or juste 1400 ?)
+* [x] Find a way to fix the max events per packet (MTU? or just use 576 ? or just 1400 ?) (probably either 1400 or 576)
 * [x] Check if GZip is used the right way (We don't anymore)
 * [x] Find a way to pass the delta as a program arg
 * [x] Add argparse4j to JGroupsTester
