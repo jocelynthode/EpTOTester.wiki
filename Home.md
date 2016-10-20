@@ -1,13 +1,13 @@
 # Roadmap October 2016
 ## General
-* [ ] Define Goal further down the line
+* [x] Define Goal further down the line
 * [ ] Choose values to test for (should we test for 60 and 250 only?)
 
 ## Testing
 * [x] Automate testing
 * [x] Prettify the automated tests
 * [x] Find a nice way to count packets sent (Wireshark?)
-* [ ] Check if JMH might be adapted to our project
+* [x] Check if JMH might be adapted to our project
 
 ## Improve Base OpenNebula Image
 * [x] Add memory capacity : `GRUB_CMDLINE_LINUX_DEFAULT="cgroup_enable=memory swapaccount=1 quiet"`
