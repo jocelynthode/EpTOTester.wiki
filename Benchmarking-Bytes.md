@@ -19,3 +19,7 @@ dstat stats :
 	* send: 4.087649 MB
 
 Not sure how to proceed to have reliable results that we can compare to EpTO
+
+
+## JGroups Solution
+We will use BPING/TCPGOSSIP/TCPPING to have an initial view and use UNICAST instead of MULTICAST as this would more closely ressemble a WAN configuration which is closer to what EpTO is trying to achieve
