@@ -1,7 +1,8 @@
 # Roadmap October 2016
 ## General
 * [x] Define Goal further down the line
-* [ ] Choose values to test for (should we test for 60 and 250 only?)
+* [X] Choose values to test for (should we test for 60 and 250 only?)
+* [ ] Run tests for no churn values
 
 ## Testing
 * [x] Automate testing
