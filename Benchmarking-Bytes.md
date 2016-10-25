@@ -23,3 +23,5 @@ Not sure how to proceed to have reliable results that we can compare to EpTO
 
 ## JGroups Solution
 We will use BPING/TCPGOSSIP/TCPPING to have an initial view and use UNICAST instead of MULTICAST as this would more closely ressemble a WAN configuration which is closer to what EpTO is trying to achieve
+
+Edit: TCPGOSSIP was decided on as Docker networking seems to not allow broadcast messages. We now use a GossipRouter as a tracker
