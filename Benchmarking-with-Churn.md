@@ -9,5 +9,8 @@ We should run 3 scenarios:
   * [x] A problem to fix, how to add a peer (with a new IP preferably) (use SIGSTOP)
   * [ ] Docker service update randomly kills other services
 
+## Problems
+When killing the coordinator the first time we can't keep track of who the new coordinator is (it might get killed again) is it a big deal ?
+
 # Real Churn
 Take a look at FTA
