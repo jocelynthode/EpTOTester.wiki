@@ -1,8 +1,23 @@
+# Roadmap November 2016
+## General
+* [x] Improve code documentation
+* [x] Improve code structure for reusability
+* [ ] Find out exactly what metrics we want to show
+
+## Testing
+* [x] Run tests for churn
+* [x] Improve drastically the benchmarking scripts
+* [x] Improve log parsing scripts
+## Report
+* [x] Create figures
+
+
+
 # Roadmap October 2016
 ## General
 * [x] Define Goal further down the line
 * [X] Choose values to test for (should we test for 60 and 250 only?)
-* [ ] Run tests for no churn values
+* [x] Run tests for no churn values
 
 ## Testing
 * [x] Automate testing
