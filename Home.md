@@ -11,7 +11,8 @@
 
 ## Report
 * [x] Create figures
-
+* [ ] Start working on basic sections structure
+* [ ] Start working on basic explanation for figures
 
 
 # Roadmap October 2016
