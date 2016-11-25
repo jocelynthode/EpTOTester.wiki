@@ -8,6 +8,7 @@
 * [x] Run tests for churn
 * [x] Improve drastically the benchmarking scripts
 * [x] Improve log parsing scripts
+
 ## Report
 * [x] Create figures
 
