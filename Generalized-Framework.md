@@ -15,4 +15,5 @@ We want to modify the `run_benchmarks.py` and `churn.py` so that they can be use
 * Refactor `run_benchmarks.py` to use YAML configuration files everywhere
 * Every tracker action (service creation /removal) should be dependant on args.tracker boolean in `run_benchmarks.py`
 * Write Guidelines stating that Apps must start all at at time X and stop after X time.
+* Write Guidelines stating that Apps must log important information into files
 * State that SIGUSR1 cannot be used by the Application
