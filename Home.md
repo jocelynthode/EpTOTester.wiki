@@ -2,7 +2,7 @@
 ## General
 * [x] Improve code documentation
 * [x] Improve code structure for reusability
-* [ ] Find out exactly what metrics we want to show
+* [x] Find out exactly what metrics we want to show
 
 ## Testing
 * [x] Run tests for churn
@@ -11,8 +11,8 @@
 
 ## Report
 * [x] Create figures
-* [ ] Start working on basic sections structure
-* [ ] Start working on basic explanation for figures
+* [x] Start working on basic sections structure
+* [x] Start working on basic explanation for figures
 
 
 # Roadmap October 2016
